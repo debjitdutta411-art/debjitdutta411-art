@@ -22,7 +22,7 @@ Currently working as an Accountent in a small complay in Kolkata.
 
 In near future I will become a Finance Data Analyst and work with many talented people.
 
-I work 6 days a week and after that I develop my Analytical skills and Learn something new everyday.
+I work 6 days a week and at night I develop my Analytical skills and Learn something new everyday.
 
 I'm always open for New Perspectives.
 
